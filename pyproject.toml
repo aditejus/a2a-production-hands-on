@@ -1,0 +1,26 @@
+[project]
+name = "a2a-production"
+version = "1.0.0"
+description = "A2A Protocol in Production: course code (ADITEJUS). Every lecture runs with one command on free tools."
+requires-python = ">=3.12"
+dependencies = [
+    "a2a-sdk[http-server,sqlite,telemetry]>=1.4.1,<2",
+    "langgraph>=1.0",
+    "mcp>=2.4,<3",
+    "httpx>=0.28",
+    "uvicorn>=0.30",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.24"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["a2alab"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

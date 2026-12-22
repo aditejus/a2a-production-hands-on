@@ -1,0 +1,13 @@
+1) Flights agent (answers with a message)
+   message  : 2 flights Berlin -> Lisbon on 2027-03-12, cheapest SK205 at $118 | {"flights": [{"arrive"
+   payload type: message | has a task id? False
+
+2) Hotels agent (answers with a task), streamed so we see every state
+   task     : state=submitted
+   status   : working
+   artifact : hotel-options: 3 hotels in Lisbon for 3 nights | {"hotels": [{"city": "Lisbon", "id": "H-
+   status   : completed
+   task id      : e4122746-b45c-4862-b435-dd1f8c1d5c15
+   context id   : 0bfa6a80-b928-4088-8419-6656c10e96ea
+   final state  : completed
+   history      : 1 message(s)   artifacts: ['hotel-options']

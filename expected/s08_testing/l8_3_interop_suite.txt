@@ -1,0 +1,15 @@
+agent    caller       card send get not-found
+hotels   sdk-jsonrpc  PASS PASS PASS PASS
+hotels   sdk-rest     PASS PASS PASS PASS
+hotels   raw-jsonrpc  PASS PASS PASS PASS
+hotels   raw-rest     PASS PASS PASS PASS
+report   sdk-jsonrpc  PASS PASS PASS PASS
+report   sdk-rest     PASS PASS PASS PASS
+report   raw-jsonrpc  PASS PASS PASS PASS
+report   raw-rest     PASS PASS PASS PASS
+booking  sdk-jsonrpc  PASS PASS PASS PASS
+booking  sdk-rest     PASS PASS PASS PASS
+booking  raw-jsonrpc  PASS PASS PASS PASS
+booking  raw-rest     PASS PASS PASS PASS
+
+48/48 checks passed

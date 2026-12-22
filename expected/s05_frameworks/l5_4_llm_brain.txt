@@ -1,0 +1,12 @@
+~ model brain: Ollama qwen2.5:1.5b
+request: I'm in Berlin and need to get to Lisbon on 2027-03-12 
+
+rules   caller sees: completed, artifact 'flights', 2 flights Berlin -> Lisbon, ['SK205', 'SK101']
+~       inside     : rules (0.04 s)
+model   caller sees: completed, artifact 'flights', 2 flights Berlin -> Lisbon, ['SK205', 'SK101']
+~       inside     : Ollama qwen2.5:1.5b (5.99 s)
+broken  caller sees: completed, artifact 'flights', 2 flights Berlin -> Lisbon, ['SK205', 'SK101']
+~       inside     : rules, after a bad model reply (0.03 s)
+~       refused    : Sure! I would love to help you plan a trip.
+
+same answer for the caller every time: True

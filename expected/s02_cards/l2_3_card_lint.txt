@@ -1,0 +1,14 @@
+
+rushed card  (http://127.0.0.1:9105)  score 15/100
+  warn   description is shorter than 30 characters: say what the agent does and for whom
+  error  version 'v2' is not MAJOR.MINOR.PATCH
+  error  two skills share the same id
+  warn   skill 'h': description under 30 characters
+  warn   skill 'h': no examples (routers and LLMs use them to pick you)
+  warn   skill 'h': no tags
+  warn   skill 'h': description under 30 characters
+  warn   skill 'h': no examples (routers and LLMs use them to pick you)
+  warn   no securitySchemes: callers cannot tell how to authenticate
+
+finished card  (http://127.0.0.1:9102)  score 100/100
+  no findings

@@ -1,0 +1,5 @@
+$ curl -s -X GET -H 'Content-Type: application/json' -H 'A2A-Version: 1.0' http://127.0.0.1:9101/.well-known/agent-card.json
+  -> Flights agent / search_flights
+$ curl -s -X POST -H 'Content-Type: application/json' -H 'A2A-Version: 1.0' -d '{"jsonrpc": "2.0", "id": "c1", "method": "SendMessage", "params": {"mess
+  -> 1 flights Berlin -> Lisbon, cheapest SK205 at $118
+  -> flight ids in the data part: ['SK205']

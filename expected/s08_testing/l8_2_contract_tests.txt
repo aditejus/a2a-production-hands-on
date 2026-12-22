@@ -1,0 +1,13 @@
+tests/test_contract.py::test_card_is_served_and_lint_clean[flights] PASSED [  8%]
+tests/test_contract.py::test_card_is_served_and_lint_clean[hotels] PASSED [ 16%]
+tests/test_contract.py::test_card_is_served_and_lint_clean[booking] PASSED [ 25%]
+tests/test_contract.py::test_card_is_served_and_lint_clean[report] PASSED [ 33%]
+tests/test_contract.py::test_reply_is_message_or_task_with_text[flights] PASSED [ 41%]
+tests/test_contract.py::test_reply_is_message_or_task_with_text[hotels] PASSED [ 50%]
+tests/test_contract.py::test_reply_is_message_or_task_with_text[booking] PASSED [ 58%]
+tests/test_contract.py::test_reply_is_message_or_task_with_text[report] PASSED [ 66%]
+tests/test_contract.py::test_unknown_task_gives_task_not_found[flights] PASSED [ 75%]
+tests/test_contract.py::test_unknown_task_gives_task_not_found[hotels] PASSED [ 83%]
+tests/test_contract.py::test_unknown_task_gives_task_not_found[booking] PASSED [ 91%]
+tests/test_contract.py::test_unknown_task_gives_task_not_found[report] PASSED [100%]
+======================== 12 passed, 1 warning in 0.47s =========================

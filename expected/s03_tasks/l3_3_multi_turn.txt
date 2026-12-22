@@ -1,0 +1,16 @@
+Conversation 1, done right (task id passed back each time):
+  you  : I want to book a seat
+  agent: [input-required] Which flight? Send a flight id like SK205.
+  you  : SK205
+  agent: [input-required] Flight SK205 has seats. What is the traveller's full name? Reply 'name: ...'
+  you  : name: Maria Silva
+  agent: [completed]
+  booking artifact: {'booking': 'BK-SK205-MS', 'flight': 'SK205', 'name': 'Maria Silva'}
+  same task all along? True | messages in history: 5
+
+Conversation 2, the classic bug (task id forgotten on the reply):
+  you  : Book SK205
+  agent: [input-required] Flight SK205 has seats. What is the traveller's full name? Reply 'name: ...'
+  you  : name: Ken Ito
+  agent: [input-required] Which flight? Send a flight id like SK205.
+  same task? False -> the agent never saw the name with the flight

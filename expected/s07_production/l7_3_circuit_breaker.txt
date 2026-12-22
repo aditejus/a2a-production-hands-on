@@ -1,0 +1,10 @@
+agent hung:
+  call 1: 1.08 s  breaker=closed    failed (AgentCardResolutionError)
+  call 2: 1.03 s  breaker=closed    failed (AgentCardResolutionError)
+  call 3: 1.03 s  breaker=open      failed (AgentCardResolutionError)
+  call 4: 0.00 s  breaker=open      fallback: 'hotel search is busy, showing flights only'
+  call 5: 0.00 s  breaker=open      fallback: 'hotel search is busy, showing flights only'
+  call 6: 0.00 s  breaker=open      fallback: 'hotel search is busy, showing flights only'
+...2 s later the agent is back (we start it) and the breaker lets one test call through:
+  call 7: 0.07 s  breaker=closed    3 hotels in Lisbon for 3 nights
+  call 8: 0.05 s  breaker=closed    3 hotels in Lisbon for 3 nights

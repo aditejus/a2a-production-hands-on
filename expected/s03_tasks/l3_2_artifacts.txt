@@ -1,0 +1,7 @@
+artifact 'hotel-options' id=150a9174-063b-43c9-a5a3-9b0c35feb91c with 2 parts
+  text part : 2 hotels in Lisbon for 3 nights
+  data part : 2 hotels, first one raw -> {'name': 'Alfama Courtyard', 'per_night': 89.0, 'total': 267.0}
+
+cheapest hotel : Harbour View Rooms  3 nights = $192
+cheapest flight: SK205 = $118
+trip total     : $310   (computed from data parts, not by reading the sentences)

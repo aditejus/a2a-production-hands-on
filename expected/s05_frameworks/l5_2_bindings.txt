@@ -1,0 +1,7 @@
+card offers: [('JSONRPC', 'http://127.0.0.1:9102/'), ('HTTP+JSON', 'http://127.0.0.1:9102/rest')]
+JSONRPC   client (JsonRpcTransport): task     : state=completed artifacts=['hotel-options']
+HTTP+JSON client (RestTransport): task     : state=completed artifacts=['hotel-options']
+
+The REST door is plain HTTP paths:
+  POST /rest/message:send -> HTTP 200, state TASK_STATE_COMPLETED, '2 hotels in Tokyo for 2 nights'
+  GET  /rest/tasks/<id>   -> HTTP 200, state TASK_STATE_COMPLETED

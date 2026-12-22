@@ -1,0 +1,43 @@
+1) GET /.well-known/agent-card.json -> Flights agent | skills: ['search_flights']
+   talks: [('JSONRPC', 'http://127.0.0.1:9101/')]
+--- 2) POST / (JSON-RPC request) (16 lines)
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "SendMessage",
+  "params": {
+    "message": {
+      "role": "ROLE_USER",
+      "messageId": "msg-001",
+      "parts": [
+        {
+          "text": "Berlin to Lisbon on 2027-03-12"
+        }
+      ]
+    }
+  }
+}
+   HTTP 200, 526 bytes
+--- 3) JSON-RPC response (flight list shortened) (21 lines)
+{
+  "result": {
+    "message": {
+      "messageId": "a4051484-7973-44f8-a4b2-84bf5e55c065",
+      "contextId": "8b0b879f-8536-475a-9224-14b77df85979",
+      "role": "ROLE_AGENT",
+      "parts": [
+        {
+          "text": "2 flights Berlin -> Lisbon on 2027-03-12, cheapest SK205 at $118"
+        },
+        {
+          "data": {
+            "flights": "<2 flights>"
+          }
+        }
+      ]
+    }
+  },
+  "id": 1,
+  "jsonrpc": "2.0"
+}
+The answer is a message from role ROLE_AGENT with 2 parts: text + data.

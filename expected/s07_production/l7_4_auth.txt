@@ -1,0 +1,7 @@
+card says log in with: ['apiKey', 'bearer'] 
+
+no credentials                   -> refused: A2AClientError HTTP Error 401: Client error '
+wrong token                      -> refused: A2AClientError HTTP Error 401: Client error '
+dashboard (read only), bearer    -> [completed] ok for dashboard: looked up SK205
+dashboard tries to book          -> [rejected] dashboard lacks scope travel:book
+trip planner, X-API-Key header   -> [completed] ok for trip-planner: booked SK205

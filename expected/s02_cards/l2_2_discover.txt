@@ -1,0 +1,17 @@
+Read 4 cards: Flights agent, Hotels agent, Booking agent, Trip report agent
+
+request : Find flights Berlin to Lisbon on 2027-03-12
+route to: Flights agent / search_flights  (score 3, matched ['berlin', 'flights', 'lisbon'])
+  message  : 2 flights Berlin -> Lisbon on 2027-03-12, cheapest SK205 at $118 | {"flights": [{"arrive": "16:05",
+
+request : Need hotels in Tokyo for 4 nights
+route to: Hotels agent / search_hotels  (score 2, matched ['hotels', 'nights'])
+  task     : state=completed artifacts=['hotel-options']
+
+request : Book flight SK205
+route to: Booking agent / book_flight  (score 3, matched ['book', 'flight', 'sk'])
+  task     : state=input-required note='Flight SK205 has seats. What is the traveller's full name? Reply 'name: 
+
+request : Make a trip report: Berlin to Lisbon on 2027-03-12 for 3 nights
+route to: Trip report agent / trip_report  (score 5, matched ['berlin', 'lisbon', 'nights', 'report', 'trip'])
+  task     : state=completed artifacts=['trip-report']

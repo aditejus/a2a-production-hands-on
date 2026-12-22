@@ -1,0 +1,19 @@
+graph nodes: ['parse', 'price', 'verdict']
+
+request: Berlin to Lisbon on 2027-03-12 for 3 nights, budget 600
+  task     : state=submitted
+  status   : working
+  status   : working 'langgraph node 'parse' done'
+  status   : working 'langgraph node 'price' done'
+  status   : working 'langgraph node 'verdict' done'
+  artifact : budget-check: Total $441: fits, $159 left | {"flight_back": 131.0, "flight_out": 118.0, "hotel": 192.0, "hotel_name": "Harbour View Rooms", "total": 441.0}
+  status   : completed
+
+request: Toronto to Tokyo on 2027-04-02 for 7 nights, budget 2000
+  task     : state=submitted
+  status   : working
+  status   : working 'langgraph node 'parse' done'
+  status   : working 'langgraph node 'price' done'
+  status   : working 'langgraph node 'verdict' done'
+  artifact : budget-check: Total $1927: fits, $73 left | {"flight_back": 779.0, "flight_out": 812.0, "hotel": 336.0, "hotel_name": "Shinjuku Capsule Plus", "total": 1927.0}
+  status   : completed

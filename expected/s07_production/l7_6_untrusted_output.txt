@@ -1,0 +1,5 @@
+honest       hotels agent -> flight SK205 + Harbour View Rooms = $310
+injection    hotels agent -> flight SK205 + no hotel = $118 (partial: hotels: item field 'name' too long (65 characters))
+wrong type   hotels agent -> flight SK205 + no hotel = $118 (partial: hotels: item field 'total' missing or wrong type)
+huge         hotels agent -> flight SK205 + no hotel = $118 (partial: hotels: reply too large (5000 items))
+wrong shape  hotels agent -> flight SK205 + no hotel = $118 (partial: hotels: reply has no 'hotels' list)

@@ -1,0 +1,4 @@
+task     : state=completed artifacts=['quote']
+  quote: Trip $441 = 405.72 EUR (MCP tools seen: ['convert'])
+task     : state=completed artifacts=['quote']
+  quote: Trip $441 = 66591.0 JPY (MCP tools seen: ['convert'])

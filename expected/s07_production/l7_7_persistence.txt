@@ -1,0 +1,8 @@
+memory task store
+  created task 0f365435...   before restart: found, state=completed, artifacts=['hotel-options']
+  after restart: TaskNotFoundError: Task not found
+sqlite task store
+  created task ee7fe0b9...   before restart: found, state=completed, artifacts=['hotel-options']
+  after restart: found, state=completed, artifacts=['hotel-options']
+
+SQLite file: .runtime/tasks.db (20480 bytes)

@@ -1,0 +1,13 @@
+answer: flight SK205 + Harbour View Rooms = $310
+
+7 spans, 1 trace id: 54a40c13740eeeca32b02df74e1552b9
+  ~ internal user request: plan my trip                    186.5 ms
+  ~   client   SendMessage  Trip planner        56.3 ms
+  ~     server   SendMessage  Trip planner        52.6 ms
+  ~       client   SendMessage  Flights agent        9.9 ms
+  ~       client   SendMessage  Hotels agent        10.4 ms
+  ~         server   SendMessage  Flights agent        1.2 ms
+  ~         server   SendMessage  Hotels agent         2.2 ms
+spans by side and agent: {'client:Flights agent': 1, 'client:Hotels agent': 1, 'client:Trip planner': 1, 'internal:app': 1, 'server:Flights agent': 1, 'server:Hotels agent': 1, 'server:Trip planner': 1}
+
+attributes you can search on: a2a.message.id, a2a.method.name, a2a.protocol.version, a2a.task.id, a2a.task.state, gen_ai.agent.description, gen_ai.agent.name, gen_ai.agent.version, gen_ai.conversation.id

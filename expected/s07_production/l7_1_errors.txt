@@ -1,0 +1,7 @@
+1. unknown method                         HTTP 200  code -32601  Method not found
+2. message with no parts                  HTTP 200  code -32602  Validation failed
+3. task that does not exist               HTTP 200  code -32001  Task not found
+4. cancel a task that does not exist      HTTP 200  code -32001  Task not found
+5. streaming on a non-streaming agent     HTTP 200  code -32004  Streaming is not supported by the agent
+6. push config on an agent without push   HTTP 200  code -32003  Push notifications are not supported by the agent
+7. broken JSON                            HTTP 200  code -32700  Expecting property name enclosed in double quotes: line 1 column 2 (ch

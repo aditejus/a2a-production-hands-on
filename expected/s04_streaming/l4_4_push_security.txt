@@ -1,0 +1,12 @@
+A) receiver checks the token
+   POST with token=None           -> HTTP 401
+   POST with token=guess          -> HTTP 401
+   POST with token=hook-secret-1  -> HTTP 200
+
+B) agent checks the push URL a caller sends
+   http://169.254.169.254/latest/meta-data/   -> refused: InvalidParamsError: Invalid push notification URL
+   http://127.0.0.1:22/                       -> refused: InvalidParamsError: Invalid push notification URL
+   file:///etc/passwd                         -> refused: InvalidParamsError: Invalid push notification URL
+   http://127.0.0.1:9108/hook                 -> accepted
+
+receiver: 12 accepted (1 test POST in A + 11 from the agent's job), 2 rejected (no/bad token)

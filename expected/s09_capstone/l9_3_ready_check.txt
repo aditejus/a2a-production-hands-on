@@ -1,0 +1,26 @@
+
+demo agent, as first written  http://127.0.0.1:9102
+  PASS  card served at well-known path         HTTP 200
+  PASS  card has no lint errors                clean
+  FAIL  card declares auth                     
+  FAIL  calls without a token are refused      HTTP 200
+  PASS  a normal request succeeds              HTTP 200
+  PASS  unknown task -> -32001                 code -32001
+  PASS  unknown method -> -32601               code -32601
+  PASS  streaming flag matches behaviour       card says False
+  PASS  p95 latency under 500 ms (20 calls)    median 28 ms
+  PASS  https outside localhost                ok
+  score 8/10
+
+same agent, secured  http://127.0.0.1:9103
+  PASS  card served at well-known path         HTTP 200
+  PASS  card has no lint errors                clean
+  PASS  card declares auth                     apiKey,bearer
+  PASS  calls without a token are refused      HTTP 401
+  PASS  a normal request succeeds              HTTP 200
+  PASS  unknown task -> -32001                 code -32001
+  PASS  unknown method -> -32601               code -32601
+  PASS  streaming flag matches behaviour       card says False
+  PASS  p95 latency under 500 ms (20 calls)    median 30 ms
+  PASS  https outside localhost                ok
+  score 10/10

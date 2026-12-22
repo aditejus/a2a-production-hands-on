@@ -1,0 +1,6 @@
+MCP tools: ['list_agents', 'ask_agent']
+list_agents -> {"flights": {"title": "Flights agent", "skills": ["search_flights"]}, "hotels": {"title": "Hotels agent", "skills": ["search_hotels"]}, "booking": {"title": "Booking agent", "skills": ["book_flight"]}}
+ask_agent('flights') -> {'text': '2 flights Berlin -> Lisbon on 2027-03-12, cheapest SK205 at $118', 'items': 2}
+ask_agent('hotels') -> {'text': '2 hotels in Tokyo for 4 nights', 'items': 2}
+ask_agent('booking') -> {'text': "Flight SK205 has seats. What is the traveller's full name? Reply 'name: ...'", 'items': 0}
+ask_agent('trains') -> ERROR Error executing tool ask_agent: unknown agent 'trains', known: ['booking', 'flights', 'hotels']

@@ -1,0 +1,17 @@
+1) stream until the connection drops
+  task     : state=submitted
+  status   : working
+  status   : working 'step 1/5: Reading the trip'
+  ...connection lost (we stop reading and close the client)
+2) the agent kept working: GetTask says 'working'
+3) SubscribeToTask(id) and read the rest (first comes a snapshot of the task right now)
+  ~ task     : state=working note='step 2/5: Checking flights'
+  ~ artifact : trip-report: Out: SK205 $118. 
+  ~ status   : working 'step 3/5: Checking hotels'
+  ~ artifact : trip-report (append): Hotel: Avenida Grand $630. 
+  ~ status   : working 'step 4/5: Adding costs'
+  ~ status   : working 'step 5/5: Writing the summary'
+  ~ artifact : trip-report (append) (last): Back: SK102 $131. Total $879.
+  ~ status   : completed
+  ~ 8 events after reconnecting
+4) final state: completed, report: Out: SK205 $118. Hotel: Avenida Grand $630. Back: SK102 $131. Total $879.

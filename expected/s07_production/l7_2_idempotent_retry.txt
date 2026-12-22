@@ -1,0 +1,10 @@
+naive caller (new id per try)
+   try 1: no answer in 1 s (A2AClientTimeoutError); wait 0.18 s and retry
+   try 2: booked BK-002
+   => agent made 2 booking(s): ['BK-001', 'BK-002']
+
+safe caller (same id) + agent that remembers ids
+   try 1: no answer in 1 s (A2AClientTimeoutError); wait 0.17 s and retry
+   try 2: booked BK-001
+   => agent made 1 booking(s): ['BK-001']
+

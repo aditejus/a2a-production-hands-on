@@ -1,0 +1,6 @@
+tests/test_agents_unit.py::test_parse_trip_reads_all_fields PASSED       [ 20%]
+tests/test_agents_unit.py::test_sold_out_flight_is_never_offered PASSED  [ 40%]
+tests/test_agents_unit.py::test_flights_agent_answers_with_message PASSED [ 60%]
+tests/test_agents_unit.py::test_hotels_agent_rejects_unknown_city PASSED [ 80%]
+tests/test_agents_unit.py::test_booking_needs_name_then_completes PASSED [100%]
+========================= 5 passed, 1 warning in 0.65s =========================

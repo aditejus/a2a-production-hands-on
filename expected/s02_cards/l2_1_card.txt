@@ -1,0 +1,13 @@
+Fetched with A2ACardResolver from http://127.0.0.1:9102/.well-known/agent-card.json
+  name        : Hotels agent  (version 1.2.0)
+  description : Finds hotel options in Lisbon and Tokyo for a number of nights, best rated first, with prices in USD.
+  provider    : Example Travel Co
+  call me at  : [('JSONRPC', 'http://127.0.0.1:9102/')]
+  streaming   : False   push: False
+  input modes : ['text/plain', 'application/json']  output: ['text/plain', 'application/json']
+  auth        : ['apiKey', 'bearer']
+  skill       : search_hotels tags=['travel', 'hotels', 'lodging']
+     example  : Hotels in Lisbon for 3 nights
+     example  : {"city": "Tokyo", "nights": 4, "max_per_night": 100}
+The card is 1352 characters of JSON with 12 top-level fields:
+  capabilities, defaultInputModes, defaultOutputModes, description, documentationUrl, name, provider, securityRequirements, securitySchemes, skills, supportedInterfaces, version

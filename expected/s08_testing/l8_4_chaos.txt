@@ -1,0 +1,6 @@
+healthy           PASS  0.26 s  flight SK205 + Harbour View Rooms = $310
+slow (5 s)        PASS  1.15 s  flight SK205 + no hotel = $118 (partial: hotels: agent failed (A2AClientTimeoutError))
+crashes           PASS  0.14 s  flight SK205 + no hotel = $118 (partial: hotels: agent failed (InternalError))
+down (no server)  PASS  0.08 s  flight SK205 + no hotel = $118 (partial: hotels: agent failed (AgentCardResolutionError))
+
+4/4 chaos cases passed

@@ -1,0 +1,24 @@
+name: test
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - name: all tests
+        run: uv run pytest -q
+      - name: every lecture matches its expected output
+        run: uv run tools/check.py --all
+      - name: every practice solution passes
+        shell: bash
+        run: for n in 1 2 3 4 5 6 7 8 9; do uv run practice/check.py $n --solution || exit 1; done

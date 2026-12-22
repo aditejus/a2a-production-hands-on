@@ -1,0 +1,14 @@
+1) sent, got task back after 0.01 s, state=submitted
+2) poll GetTask every 0.5 s
+   ~  0.5 s  working    step 2/5: Checking flights
+   ~  1.0 s  working    step 3/5: Checking hotels
+   ~  1.5 s  working    step 4/5: Adding costs
+   ~  2.0 s  completed  
+   final state: completed
+   result: Out: SK205 $118. Hotel: Avenida Grand $630. Back: SK102 $131. Total $879.
+3) start a second report, then cancel it
+   cancel -> state=canceled note='Cancelled by the caller.'
+4) ListTasks
+   f5e84295...  canceled
+   3bdb09a3...  completed
+   2 tasks on this agent

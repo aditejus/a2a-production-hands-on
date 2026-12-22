@@ -1,0 +1,20 @@
+1) discovered 5 agents; picked by skill tag: {'plan': 'Trip planner', 'report': 'Trip report agent', 'book': 'Booking agent'}
+2) planner (asks flights + hotels in parallel): flight SK205 + Harbour View Rooms = $310
+   stream: step 1/5: Reading the trip
+   stream: step 2/5: Checking flights
+   stream: step 3/5: Checking hotels
+   stream: step 4/5: Adding costs
+   stream: step 5/5: Writing the summary
+3) streamed report: 11 events, ends with 'Back: SK102 $131. Total $879.'
+4) booking: you 'Book SK205' -> input-required
+4) booking: you 'name: Maria Silva' -> completed
+5) same call without a token -> HTTP 401 (every agent is secured)
+6) a read-only caller tries to book -> rejected: You lack scope travel:book.
+
+step      result                                                  time
+discover  5 cards read                                            -
+plan      flight SK205 + Harbour View Rooms = $310                0.08 s
+report    11 streamed events                                      1.03 s
+book      Booked SK205 for Maria Silva                            0.02 s
+security  no token -> HTTP 401, read-only -> rejected             -
+total 1.25 s

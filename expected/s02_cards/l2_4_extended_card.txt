@@ -1,0 +1,4 @@
+public card (anyone)       : ['book_flight'] | extendedAgentCard = True
+extended, no token         : HTTP 401 {'error': 'unauthenticated: send Authorization: Bearer <token> or X-API-Key'}
+extended, dashboard        : ['book_flight']   scopes=['travel:read']
+extended, ops-admin        : ['book_flight', 'refund_booking']   scopes=['travel:book', 'travel:read', 'travel:refund']

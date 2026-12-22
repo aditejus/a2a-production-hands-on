@@ -1,0 +1,9 @@
+open mandate, signed by the user : {'type': 'open mandate', 'task': 'Lisbon trip', 'max_total': 400, 'expires': '2027-03-01'} sig e72de7707ce30583
+checkout mandate, user approved  : [['SK205', 118], ['Harbour View Rooms x3', 192]] total 310
+
+1) honest agent pays for the approved cart
+    ACCEPT: payment mandate {'checkout_hash': 'c489c34d3641', 'amount': 310}
+2) a compromised agent swaps the hotel for a pricier one after approval
+    REFUSE: checkout mandate: signature invalid (changed after the user approved it)
+3) the agent builds a new, properly signed cart, but it breaks the user's limit
+    REFUSE: checkout $772 is over the user's limit $400
